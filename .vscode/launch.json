@@ -14,6 +14,17 @@
     {
       "type": "node",
       "request": "launch",
+      "name": "Debug current TS file",
+      "runtimeExecutable": "/opt/homebrew/bin/node",
+      "program": "${workspaceFolder}/node_modules/ts-node/dist/bin.js",
+      "args": ["${file}"],
+      "cwd": "${workspaceFolder}",
+      "skipFiles": ["<node_internals>/**"],
+      "console": "integratedTerminal"
+    },
+    {
+      "type": "node",
+      "request": "launch",
       "name": "Launch Program",
       "runtimeExecutable": "/opt/homebrew/bin/node",
       "skipFiles": ["<node_internals>/**"],

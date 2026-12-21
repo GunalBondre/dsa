@@ -7,7 +7,6 @@ def topK(nums,k):
     buckets = [[] for _ in range(len(nums) + 1)]
     for num, c in count.items():
         buckets[c].append(num)
-    print(buckets)
 
     ans = []
     for i in range(len(buckets)-1,0,-1):
